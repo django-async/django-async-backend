@@ -1947,4 +1947,4 @@ pool = ["psycopg-pool"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12"
-content-hash = "a4e6ed5b29fd6a220c12e1bf177632556e3ef3c10a0229d7cc3bdea51f3fe7b8"
+content-hash = "37d0b18df401da85d03cde1d1085ed2d5264b4ab28da01cc16faea5ebfc0e27f"

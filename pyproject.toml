@@ -1,20 +1,23 @@
-[tool.poetry]
+[project]
 name = "django-async-backend"
 version = "6.1.5"
 description = "True async Django ORM and PostgreSQL backend with connection pooling and async transactions"
 readme = "README.md"
-authors = ["Arfey <arfey@gmail.com>"]
+authors = [{name = "Arfey", email = "misha.gavela@gmail.com"}]
+license = "Apache-2.0 AND BSD-3-Clause"
+license-files = ["LICENSE", "LICENSE.django"]
+requires-python = ">=3.12"
 classifiers = [
     "Environment :: Web Environment",
     "Development Status :: 5 - Production/Stable",
 
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
 
     "Framework :: Django",
 
     "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
@@ -31,22 +34,19 @@ keywords = [
   "database",
   "ORM",
 ]
-license = "MIT"
-homepage = "https://github.com/Arfey/django-async-backend"
-documentation = "https://django-async-backend.readthedocs.io/"
-repository = "https://github.com/Arfey/django-async-backend"
+dependencies = [
+    "django>=6.1",
+    "psycopg>=3.2.13,<4",
+]
 
-[tool.poetry.dependencies]
-python = ">=3.12"
-django = ">=6.1"
-psycopg = "^3.2.13"
-psycopg-binary = {version = "^3.2.13", optional = true}
-psycopg-pool = {version = "^3", optional = true}
+[project.optional-dependencies]
+binary = ["psycopg-binary>=3.2.13,<4"]
+pool = ["psycopg-pool>=3,<4"]
 
-[tool.poetry.extras]
-binary = ["psycopg-binary"]
-pool = ["psycopg-pool"]
-
+[project.urls]
+Homepage = "https://github.com/Arfey/django-async-backend"
+Documentation = "https://django-async-backend.readthedocs.io/"
+Repository = "https://github.com/Arfey/django-async-backend"
 
 [tool.poetry.group.dev.dependencies]
 coverage = "^7.13.4"
@@ -76,7 +76,7 @@ linkify-it-py = "^2"
 roman-numerals-py = "<4"
 
 [build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
+requires = ["poetry-core>=2.2.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.darker]

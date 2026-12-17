@@ -1,4 +1,6 @@
 # This file was generated automatically. Do not modify it manually. (based on django 6.1)
+# Derived from Django, Copyright (c) Django Software Foundation and individual contributors.
+# Licensed under the BSD 3-Clause License, see LICENSE.django.
 from django_async_backend.db import async_connections as connections
 
 """
