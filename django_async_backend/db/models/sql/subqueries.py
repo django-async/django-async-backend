@@ -2,7 +2,6 @@
 # Derived from Django, Copyright (c) Django Software Foundation and individual contributors.
 # Licensed under the BSD 3-Clause License, see LICENSE.django.
 from django_async_backend.db.models.sql.query import Query
-
 """
 Query subclasses which provide extra functionality beyond simple data
 retrieval.
