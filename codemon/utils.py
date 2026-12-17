@@ -184,6 +184,8 @@ def write_ast(ast, config, version):
     ) as f:
         f.write(
             f"# This file was generated automatically. Do not modify it manually. (based on django {version})\n"  # noqa
+            "# Derived from Django, Copyright (c) Django Software Foundation and individual contributors.\n"  # noqa
+            "# Licensed under the BSD 3-Clause License, see LICENSE.django.\n"
         )
         f.write(ast.code)
 

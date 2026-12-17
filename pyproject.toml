@@ -31,7 +31,7 @@ keywords = [
   "database",
   "ORM",
 ]
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://github.com/Arfey/django-async-backend"
 documentation = "https://django-async-backend.readthedocs.io/"
 repository = "https://github.com/Arfey/django-async-backend"
